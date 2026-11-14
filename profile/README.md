@@ -1,12 +1,17 @@
-## Hi there 👋
+<p align="center"><img src="https://raw.githubusercontent.com/DraftDB/.github/main/profile/logo.png" width="120" alt="DraftDB"></p>
 
-<!--
+# DraftDB
 
-**Here are some ideas to get you started:**
+Application web de **conception collaborative de schémas de bases de données** : plusieurs personnes éditent
+le même schéma, le versionnent, le font approuver, puis en tirent des scripts SQL pour MySQL et PostgreSQL.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Projet de la SAÉ 5.A.01 (BUT3 Informatique, IUT de Montreuil).
+
+## Dépôts
+
+- [`draftdb-front`](https://github.com/DraftDB/draftdb-front) : éditeur de schémas, adapté de [ChartDB](https://github.com/chartdb/chartdb) v1.20.1.
+- [`draftdb-back`](https://github.com/DraftDB/draftdb-back) : API FastAPI et base PostgreSQL.
+
+## Licence
+
+Le front est dérivé de ChartDB, sous licence AGPL-3.0 : la licence d'origine est conservée dans `draftdb-front`.
